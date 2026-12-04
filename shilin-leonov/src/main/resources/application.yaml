@@ -1,0 +1,13 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: shilin-leonov
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/shop_db}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
